@@ -466,6 +466,21 @@ Potential included value:
 
 Dashboard/publishing/platform access exists as part of an active SLAI Web subscription.
 
+### Active-subscription maintenance entitlement (decision recorded 2026-11-16)
+
+**Decision:** Customer-facing SLAI Web maintenance/editor settings are available only while that website has an **active, entitled SLAI Web subscription**. Buying an initial build does not confer perpetual access to the managed editing and maintenance platform. This applies whether the customer uses SLAI Web independently or connects ServicesOS or another SLAI product.
+
+- Customers with a valid active subscription may make approved routine changes themselves (business hours, public services, photos, approved copy, theme/layout controls, and other supported settings). The goal is **low-touch ongoing website maintenance**, not ongoing developer intervention for ordinary edits.
+- Customer self-service, professional website delivery, and temporary SLAI developer/support access are **separate authorities**. An active subscription is necessary for the site's maintenance surface, but it is **not sufficient by itself** to authorize a developer. Developer access also requires named identity, explicit assignment to that customer project, least-privilege rights, a bounded duration, auditability, and revocation. Developer permissions never grant cross-customer access by default.
+- A developer may only edit the project settings/content authorized by the assignment; customer billing, other tenants, platform infrastructure, private business data, and credentials stay outside that grant. Customer review/approval and versioned publication remain required where configured.
+- Enforce entitlement, project scope, role, and expiry in trusted backend authorization for every protected operation. Hiding editor buttons or projects in the UI is not a security boundary.
+- Once a subscription is no longer entitled, block routine maintenance/editor/publishing operations in accordance with the cancellation and transition policy below. Do not imply continued free hosting or perpetual editing. Preserve customer ownership of their domain and content and an appropriate export/handoff process.
+- **Open policy details:** billing grace periods, past-due handling, exact transition/export window, who can authorize developer assignments, and whether non-editing account/billing/export views remain accessible. Define these before implementation; do not silently treat an expired subscription as grounds to erase customer-owned content.
+
+**Business model intent:** SLAI Web is a standalone product capable of producing subscription revenue without ServicesOS; optional product integrations must not accidentally unlock SLAI Web editor access without the SLAI Web entitlement. Routine self-service updates keep developer/QA capacity focused on new site builds, custom requests, fixes, and approved releases.
+
+**Status:** Future SLAI Web V1 planning contract; no permission to begin building SLAI Web before the ServicesOS release gate.
+
 ## Build / Implementation Options
 
 Working packaging hypotheses to validate:
