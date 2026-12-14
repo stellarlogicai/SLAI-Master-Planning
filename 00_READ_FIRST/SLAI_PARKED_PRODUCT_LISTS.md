@@ -332,13 +332,13 @@ Promotion trigger: ServicesOS stability and available financial/development capa
 
 ---
 
-## 11. ALL-IN-CHAT-POKER
+## 11. Stellar Poker (ALL-IN-CHAT-POKER revival)
 
 Status: Parked / historical recovery and future modernization
 
 Purpose: Revive the original community poker/blackjack game and Acey as Stellar; private Discord nights, browser/desktop and Twitch chat play, secure private hands, modern 2D anime host, local inference and memory, AIC cosmetic marketplace, creator graphic collections and legally gated charity concepts.
 
-Planning folder: [18_ALL_IN_CHAT_POKER](../18_ALL_IN_CHAT_POKER/README.md).
+Planning folder: [18_ALL_IN_CHAT_POKER](../18_ALL_IN_CHAT_POKER/README.md). Recovery repository: [Stellar-Poker](https://github.com/stellarlogicai/Stellar-Poker), private and parked; selected historical reference archive verified, not runnable.
 
 Promotion trigger: ServicesOS customer-ready stability, sufficient financial/development capacity, explicit founder approval and bounded recovery task. Preserve historical commits and original assets. No live wagering, donation-required entry, purchases, outreach or implementation authorized.
 
@@ -376,7 +376,7 @@ Parked:
 9. SLAI Internal OS
 10. GrowOS / GreenhouseOS
 11. SLAI Home
-12. ALL-IN-CHAT-POKER
+12. Stellar Poker (ALL-IN-CHAT-POKER revival)
 
 Founder rule:
 

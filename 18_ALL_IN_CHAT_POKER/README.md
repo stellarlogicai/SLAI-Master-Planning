@@ -1,20 +1,24 @@
-# ALL-IN-CHAT-POKER — Revival planning
+# Stellar Poker — ALL-IN-CHAT-POKER revival planning
 
 Document Status: Complete (planning capture; design remains subject to review)  
 Implementation Status: Planned / Parked  
 Last Updated: 2026-12-13  
-Implementation Repo: Historical reference `Mercetti/ALL-IN-CHAT-POKER`; revival location TBD  
+Implementation Repo: `stellarlogicai/Stellar-Poker` (private, parked recovery archive); historical source `Mercetti/ALL-IN-CHAT-POKER`  
 Related Commits: Historical recovery candidate `03b9acb802aff361a61386ddd86a378494ff095a`; reviewed HEAD `387516a042469729419cf9d05b97cd835b7d2476`  
 Validation: Source review only; executable recovery and external approvals pending  
 Remaining Follow-Ups: See [Roadmap and validation](07_Roadmap_and_Validation.md).
 
 ## Purpose and authority
 
-Preserve the December 13, 2026 founder brainstorming and source-based recovery audit as one canonical future-project lane. ServicesOS remains priority one. This is not authorization to code, buy assets, contact creators, deploy, collect money, or alter the historical repository. No change to the existing priority ranking. Working title ALL-IN-CHAT-POKER 2.0 is not an approved commercial rebrand.
+Preserve the December 13, 2026 founder brainstorming and source-based recovery audit as one canonical future-project lane. ServicesOS remains priority one. This is not authorization to code, buy assets, contact creators, deploy, collect money, or alter the historical repository. No change to the existing priority ranking. Jamie selected Stellar Poker as the revival name on December 13, 2026. Commercial name/trademark clearance is pending. Keep this existing planning folder path for stable links.
 
 Jamie originally built a website-based poker game because a friend hosts poker nights by pointing a camera at a physical table, dealing manually and taking players' instructions over Discord. The aim is to remove the administrative burden while keeping the social experience. The friend is a possible first beta tester, not a committed customer. Streamers, Discord groups and friends should be able to play together without requiring a public broadcast.
 
 The original game and Acey are the recovery scope. Helm is separate research; Jamie recalls it may have been an early form of Anti-CheatOS, but that lineage is not verified. Jamie recalls a deletion incident; source history confirms substantial implementation differences, not the exact cause or last working version. Preserve all surviving history. Do not import the unrelated Helm platform.
+
+## Updated recovery checkpoint (December 13, 2026)
+
+[Stellar Poker repository](https://github.com/stellarlogicai/Stellar-Poker) now contains a verified **45-file historical reference archive**, committed as `57b42508f4f431f002212a12fe96440be1b0a36c`. The preferred recovery source is January 9, 2026 `3da6541ea6fa9c0e142f32bef072acda7c96cae8`, immediately before the large server reduction. It supersedes December 28 as the first forensic candidate; older docs' historical commit references are retained as evidence, not the current preferred baseline. See [recovery manifest](https://github.com/stellarlogicai/Stellar-Poker/blob/main/RECOVERY_MANIFEST.md) and [historical audit](02_Historical_Audit_and_Recovery.md). Archive only; not runnable, no application validation. Texas Hold'em and blackjack have separate surviving modes; video poker/five-card draw helpers and controls also survive, standalone play not verified. Preserve mode-specific payouts rather than assuming every payout is a Hold'em pot.
 
 ## Decisions and distinctions
 
