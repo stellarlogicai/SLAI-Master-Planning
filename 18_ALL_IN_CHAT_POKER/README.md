@@ -47,6 +47,14 @@ These new implementation-planning documents expand the existing conceptual roadm
 
 The visual contracts elaborate SP-09, SP-17, SP-20 and SP-22: approved reference scene first, 2D character design, mode-specific tables, reusable cosmetic templates, historical asset metadata inventory and performance/visual QA. Proposed palette and budgets are not final approval.
 
+- [Game mode contracts, Sabotage and Custom Workshop](13_Game_Mode_Contracts.md)
+- [Streamer control center and onboarding](14_Streamer_Control_Center.md)
+- [Stellar character bible](15_Stellar_Character_Bible.md)
+- [Operating economics](16_Operating_Economics.md)
+- [V1 scope baseline and freeze gate](17_V1_Scope_Freeze.md)
+
+Founder direction December 14: published standard rules for traditional games; separate Sabotage and custom-game concept. Post-V1 experimental defaults, no paid abilities or arbitrary code. Planning closure draft: five remaining topics documented; scope acceptance, actual rules verification and activation remain pending.
+
 ## Shared-platform relationship
 
 Potential future reusable components: local SLM lifecycle, event-driven personality, scoped memory and moderation, audio/animation, creator branding and QA tools for GrowthAI Creator Studio, SLAI Assistant, SLAI Intelligence and Forge. See [GrowthAI](../05_GrowthAI/), [Platform Core](../15_SLAI_Platform_Core/), [company engineering method](../03_SLAI_Company/SLAI_AI_Assisted_Engineering_Operating_Model.md), [SLAIOS](../04_SLAIOS_Internal/) and [AntiCheat research](../10_AntiCheat_Security/). Game must run independently; do not require those future products or share production data/credentials. Verify rights to source, artwork, models, voices and other assets before commercial reuse.

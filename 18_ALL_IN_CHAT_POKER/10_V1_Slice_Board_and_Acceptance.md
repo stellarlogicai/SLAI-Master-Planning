@@ -50,6 +50,10 @@ SP-04 can be implemented after the Hold'em vertical slice; SP-05 and SP-21 can b
 
 GP-00–05 in [graphics production and QA](12_Graphics_Asset_Production_and_QA.md) refine SP-00, SP-09, SP-10, SP-17, SP-20 and SP-22, not extra independently activated work. Founder must accept the [art bible](11_Visual_Art_Bible_and_Interface_Design.md) and reference scene before mass asset production. Historical graphic metadata inventory is not a binary migration or visual acceptance.
 
+## Final planning contracts and experimental backlog
+
+See [mode contracts](13_Game_Mode_Contracts.md), [host onboarding](14_Streamer_Control_Center.md), [character bible](15_Stellar_Character_Bible.md), [economics](16_Operating_Economics.md) and [scope freeze gate](17_V1_Scope_Freeze.md). SP-X1 Sabotage, SP-X2 bounded custom preset builder, SP-X3 optional sharing/AI-assisted drafts are separately gated post-V1 proposals, not part of SP-00–24. Standard rules editions and V1 release scope need founder acceptance. No additional activation.
+
 ## Engineering slice procedure
 
 1. Read `$HOME/.codex/AGENTS.md` if present, game root AGENTS, nearest nested AGENTS, current state, current board, named contracts and source. Report HEAD/base, clean/dirty status, protected archive hash, allowed paths, exclusions and stop conditions. Never overwrite unrelated work.

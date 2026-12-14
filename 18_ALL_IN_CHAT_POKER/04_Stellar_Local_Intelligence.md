@@ -8,6 +8,10 @@ Related Commits: Historical recovery candidate `03b9acb802aff361a61386ddd86a3784
 Validation: Source review only; executable recovery and external approvals pending  
 Remaining Follow-Ups: See [Roadmap and validation](07_Roadmap_and_Validation.md).
 
+## Character specification
+
+See [Stellar character bible](15_Stellar_Character_Bible.md) for proposed core identity, presets, moderation/voice behavior and evaluation corpus. Model-independent personality remains subject to founder review.
+
 ## Direction
 
 Evolve Acey's game host concept into Stellar (working name), an expressive 2D anime-style dealer, community host, moderator and conversational companion. No dependence on Helm or future SLAIOS. Cloud runs authoritative game; streamer's PC runs optional local inference, memory, speech and animation. Other players can use browser or chat without installing a model. AI never changes cards, results or balances and receives only authorized public facts. Keep neutral during competitive hands; no selective strategy advice or disclosure of concealed cards.

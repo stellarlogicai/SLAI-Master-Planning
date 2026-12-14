@@ -8,6 +8,10 @@ Related Commits: Historical recovery candidate `03b9acb802aff361a61386ddd86a3784
 Validation: Source review only; executable recovery and external approvals pending  
 Remaining Follow-Ups: See [Roadmap and validation](07_Roadmap_and_Validation.md).
 
+## Operating model
+
+See [operating economics](16_Operating_Economics.md) for illustrative costs and revenue scenarios, measured budget gates and assumptions. No pricing or spending approved.
+
 ## Commercial boundary
 
 AIC (All-In Chips) is the original cosmetic currency, as Jamie clarified. Distinguish purchased cosmetic credits from free, nonredeemable gameplay chips. No conversion, sale, cash-out, wager of AIC or valuable prizes tied to hands/predictions in initial game. Free replenishment without paywall or disadvantage. Cosmetics may be sold directly or through AIC once approved; no randomized paid rewards, artificial scarcity pressure or misleading pricing. Historical storefront mentioned AIC packs; old price examples and checkout code are not approved pricing/payment design. Separate ledger, entitlement grants, refunds/reversals, idempotent verified provider events and user receipts. Legal and processor approval required before enabling purchases; do not assume Stripe or ServicesOS merchant setup permits gaming-related commerce. No financial flows approved here.
