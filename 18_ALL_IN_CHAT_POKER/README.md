@@ -1,0 +1,37 @@
+# ALL-IN-CHAT-POKER — Revival planning
+
+Document Status: Complete (planning capture; design remains subject to review)  
+Implementation Status: Planned / Parked  
+Last Updated: 2026-12-13  
+Implementation Repo: Historical reference `Mercetti/ALL-IN-CHAT-POKER`; revival location TBD  
+Related Commits: Historical recovery candidate `03b9acb802aff361a61386ddd86a378494ff095a`; reviewed HEAD `387516a042469729419cf9d05b97cd835b7d2476`  
+Validation: Source review only; executable recovery and external approvals pending  
+Remaining Follow-Ups: See [Roadmap and validation](07_Roadmap_and_Validation.md).
+
+## Purpose and authority
+
+Preserve the December 13, 2026 founder brainstorming and source-based recovery audit as one canonical future-project lane. ServicesOS remains priority one. This is not authorization to code, buy assets, contact creators, deploy, collect money, or alter the historical repository. No change to the existing priority ranking. Working title ALL-IN-CHAT-POKER 2.0 is not an approved commercial rebrand.
+
+Jamie originally built a website-based poker game because a friend hosts poker nights by pointing a camera at a physical table, dealing manually and taking players' instructions over Discord. The aim is to remove the administrative burden while keeping the social experience. The friend is a possible first beta tester, not a committed customer. Streamers, Discord groups and friends should be able to play together without requiring a public broadcast.
+
+The original game and Acey are the recovery scope. Helm is separate research; Jamie recalls it may have been an early form of Anti-CheatOS, but that lineage is not verified. Jamie recalls a deletion incident; source history confirms substantial implementation differences, not the exact cause or last working version. Preserve all surviving history. Do not import the unrelated Helm platform.
+
+## Decisions and distinctions
+
+Founder direction: modernize rather than reproduce the old visual quality; migrate to Netlify and Firebase; support browser play and downloadable streamer experience; keep chat participation and private hands; evolve Acey toward Stellar; prefer anime-style 2D character first; optional selected-model downloads, local streamer memory and cloud personality backup; customizable outfits/chip skins/frames/nameplates; AIC is cosmetic currency; defer real-money wagering; explore streamer-managed charity events and sponsored creator graphic sets.
+
+Planning recommendations, not final contracts: shared TypeScript engine, React web/desktop shell, Firestore-first authority, optional RTDB presence, local inference runtime, opt-in encrypted backup, separate virtual gameplay chips, free-entry fundraising initially, creator revenue share and model tiers. Exact framework, rules, licensing, prices, partnerships and launch conditions require validation and founder approval.
+
+## Document map
+
+- [Product vision and community experience](01_Product_Vision.md)
+- [Historical audit and recovery sources](02_Historical_Audit_and_Recovery.md)
+- [Game and cloud architecture](03_Game_and_Cloud_Architecture.md)
+- [Stellar local intelligence and memory](04_Stellar_Local_Intelligence.md)
+- [Art direction and cosmetics](05_Art_Direction_and_Cosmetics.md)
+- [Creator business model, charity and compliance](06_Creator_Commerce_and_Charity.md)
+- [Roadmap, acceptance gates and risk register](07_Roadmap_and_Validation.md)
+
+## Shared-platform relationship
+
+Potential future reusable components: local SLM lifecycle, event-driven personality, scoped memory and moderation, audio/animation, creator branding and QA tools for GrowthAI Creator Studio, SLAI Assistant, SLAI Intelligence and Forge. See [GrowthAI](../05_GrowthAI/), [Platform Core](../15_SLAI_Platform_Core/), [company engineering method](../03_SLAI_Company/SLAI_AI_Assisted_Engineering_Operating_Model.md), [SLAIOS](../04_SLAIOS_Internal/) and [AntiCheat research](../10_AntiCheat_Security/). Game must run independently; do not require those future products or share production data/credentials. Verify rights to source, artwork, models, voices and other assets before commercial reuse.

@@ -332,6 +332,18 @@ Promotion trigger: ServicesOS stability and available financial/development capa
 
 ---
 
+## 11. ALL-IN-CHAT-POKER
+
+Status: Parked / historical recovery and future modernization
+
+Purpose: Revive the original community poker/blackjack game and Acey as Stellar; private Discord nights, browser/desktop and Twitch chat play, secure private hands, modern 2D anime host, local inference and memory, AIC cosmetic marketplace, creator graphic collections and legally gated charity concepts.
+
+Planning folder: [18_ALL_IN_CHAT_POKER](../18_ALL_IN_CHAT_POKER/README.md).
+
+Promotion trigger: ServicesOS customer-ready stability, sufficient financial/development capacity, explicit founder approval and bounded recovery task. Preserve historical commits and original assets. No live wagering, donation-required entry, purchases, outreach or implementation authorized.
+
+---
+
 # Promotion Rules
 
 A parked list can become live only if it passes at least one of these tests:
@@ -364,6 +376,7 @@ Parked:
 9. SLAI Internal OS
 10. GrowOS / GreenhouseOS
 11. SLAI Home
+12. ALL-IN-CHAT-POKER
 
 Founder rule:
 
