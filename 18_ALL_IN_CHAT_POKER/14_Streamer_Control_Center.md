@@ -35,6 +35,10 @@ Player: join link/code -> sign in/link identity if using chat -> read rules and 
 
 One coherent navigation shell; primary action reflects current game state. Avoid generic SaaS dashboard clutter. Separate local host configuration from authoritative cloud session state. Confirm consequential actions, display persistence/provider acknowledgment, disable conflicting in-flight operations. Model manager shows selected model's verified license, size, RAM estimate and download progress, cancel/rollback, deterministic fallback. No all-model download. Host controls cannot bypass engine or membership. Moderators have least-privilege roles, no ownership/payment/model administration. Platform ban actions separately scoped, serious or ambiguous moderation human-approved.
 
+## Voice control and audience routing
+
+See [voice listener/private audio](18_Stellar_Voice_and_Private_Audio.md) for optional local PTT, safe moderation confirmation, public/private/silent channels, headset/OBS route test and private text fallback. Wake word and advanced interruption later subject to performance/approval.
+
 ## Reliability and acceptance
 
 Before stream: test overlay public-only, integration status, synthetic sample deal, voice/caption, model resource load, no private cards in captured region. OBS works independently of private browser and local model; disconnect does not abort authoritative game. During game show backend-confirmed action and current version; stale commands reject and refresh, reconnect restores seat and own hand. Host outage: durable deadlines continue under disclosed policy; no secret local authority. After game: final verified results, optional summary, explicit end and memory consent. No fabricated stats. Data retention and role/permission scope explicit.

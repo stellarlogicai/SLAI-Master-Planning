@@ -54,6 +54,10 @@ GP-00–05 in [graphics production and QA](12_Graphics_Asset_Production_and_QA.m
 
 See [mode contracts](13_Game_Mode_Contracts.md), [host onboarding](14_Streamer_Control_Center.md), [character bible](15_Stellar_Character_Bible.md), [economics](16_Operating_Economics.md) and [scope freeze gate](17_V1_Scope_Freeze.md). SP-X1 Sabotage, SP-X2 bounded custom preset builder, SP-X3 optional sharing/AI-assisted drafts are separately gated post-V1 proposals, not part of SP-00–24. Standard rules editions and V1 release scope need founder acceptance. No additional activation.
 
+## Voice sub-gates
+
+[Stellar voice adapter](18_Stellar_Voice_and_Private_Audio.md) refines SP-13/14/15/17/22; VE-01–03 proposed local PTT, recognition and verified routing, not independently activated. Voice scope conditional; no wake word/continuous listening before approval and measured validation.
+
 ## Engineering slice procedure
 
 1. Read `$HOME/.codex/AGENTS.md` if present, game root AGENTS, nearest nested AGENTS, current state, current board, named contracts and source. Report HEAD/base, clean/dirty status, protected archive hash, allowed paths, exclusions and stop conditions. Never overwrite unrelated work.

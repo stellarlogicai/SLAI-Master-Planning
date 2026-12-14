@@ -167,3 +167,7 @@ A capability should move into the shared Decision Intelligence Layer only when r
 **SLAI Decision Intelligence Layer** is the canonical name going forward.
 
 The older phrase **SLAI Deterministic Intelligence Layer** should be treated as the predecessor name. Its deterministic philosophy remains foundational, but new planning and future implementation should use the new canonical name to avoid expensive code and contract renames later.
+
+## Voice and communication adapter (future)
+
+[SLAI Voice Engine](SLAI_Voice_Engine_and_Communication_Intelligence.md) consumes structured verified results and routes speech/captions to authorized audiences. Deterministic audience/permission policy and human approval cannot be overridden by recognition or language models. Voice transport is separate from decision authority; no expansion of Core V1.

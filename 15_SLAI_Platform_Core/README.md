@@ -159,3 +159,7 @@ The inventory capability is intentionally not owned by RetailOS. RetailOS is a f
 Shared intelligence principle:
 
 > **The intelligence systems specialize; the communication model generalizes; frontier AI is an escalation layer, not the default engine behind every sentence.**
+
+## 2026-12-14 — Shared voice and communication planning
+
+[SLAI Voice Engine and Communication Intelligence](SLAI_Voice_Engine_and_Communication_Intelligence.md) defines local listening/STT/TTS, audience-aware private/public/silent delivery, interruption timing, permission and consent boundaries, safe routing, and modular product adapters. Stellar Poker is the proposed first proof; not part of Core V1 extraction or active build. Reuse only after demonstrated value and approval.

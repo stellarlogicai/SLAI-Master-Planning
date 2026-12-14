@@ -24,6 +24,10 @@ This completes the previously identified planning gaps but is a proposed freeze,
 
 AIC ledger/catalog and nonmonetary entitlement test grants may be V1; paid checkout not required. Desktop local inference optional, deterministic host must always work. No hidden-card strategy advice. Browser players do not install model. Preserve original features in backlog even if not initial release. Friend beta consent and availability unconfirmed. No scheduled launch.
 
+## Conditional voice extension
+
+Founder requested local listener and streamer-only essential audio. Optional basic push-to-talk local STT and verified public/private output separation are recommended V1 candidates, conditional on [voice adapter](18_Stellar_Voice_and_Private_Audio.md) prototype, privacy/OBS tests, resource measurements and final scope approval. Wake word and continuous conversation later by default. Text fallback required; no microphone requirement for play. No expansion of shared Core V1.
+
 ## Definition of done and decision register
 
 Before activation: confirm historical source/rights/secret/backup audit, resources and exact protected repo. Before SP-02/03/04: select published rules versions and digital adaptations; before SP-09: approve reference scene and character; before SP-13/15: confirm desktop runtime/model benchmark and licenses; before SP-20: approve cosmetic scope and budget; before SP-22: freeze supported modes, integrations, platforms, backup and tournament scope. Founder approval required for scope reductions/additions. No speculative infrastructure or broad extraction. Use versioned Core interface only if proven and released; ServicesOS untouched.

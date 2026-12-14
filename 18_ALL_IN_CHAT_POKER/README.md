@@ -55,6 +55,8 @@ The visual contracts elaborate SP-09, SP-17, SP-20 and SP-22: approved reference
 
 Founder direction December 14: published standard rules for traditional games; separate Sabotage and custom-game concept. Post-V1 experimental defaults, no paid abilities or arbitrary code. Planning closure draft: five remaining topics documented; scope acceptance, actual rules verification and activation remain pending.
 
+- [Stellar voice listener and private audio](18_Stellar_Voice_and_Private_Audio.md) — game adapter for the [shared SLAI Voice Engine](../15_SLAI_Platform_Core/SLAI_Voice_Engine_and_Communication_Intelligence.md); optional V1 candidate subject to routing and hardware tests. No activation.
+
 ## Shared-platform relationship
 
 Potential future reusable components: local SLM lifecycle, event-driven personality, scoped memory and moderation, audio/animation, creator branding and QA tools for GrowthAI Creator Studio, SLAI Assistant, SLAI Intelligence and Forge. See [GrowthAI](../05_GrowthAI/), [Platform Core](../15_SLAI_Platform_Core/), [company engineering method](../03_SLAI_Company/SLAI_AI_Assisted_Engineering_Operating_Model.md), [SLAIOS](../04_SLAIOS_Internal/) and [AntiCheat research](../10_AntiCheat_Security/). Game must run independently; do not require those future products or share production data/credentials. Verify rights to source, artwork, models, voices and other assets before commercial reuse.
