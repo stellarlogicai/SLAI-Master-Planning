@@ -46,6 +46,10 @@ All slices below BLOCKED — parked until Jamie authorizes. Historical archive i
 
 SP-04 can be implemented after the Hold'em vertical slice; SP-05 and SP-21 can be post-V1 if needed, but preserve all recovered behavior in roadmap. Optional encrypted backup, full store and second/third mode need explicit release scope decision. No real-money betting or donation-required/prediction wagering in this board; separate regulated planning gate. Cross-product extraction is a separate approval, not implicit SP dependency. These are proposed slices, not commitments. Re-estimate after SP-00/02/09, no deadline guarantee. Earlier 175–325 productive-hour estimate is provisional and omits uncertain dependencies, third-mode depth, professional artwork and legal/platform approval; broader polished multi-game release may exceed it.
 
+## Visual production sub-gates
+
+GP-00–05 in [graphics production and QA](12_Graphics_Asset_Production_and_QA.md) refine SP-00, SP-09, SP-10, SP-17, SP-20 and SP-22, not extra independently activated work. Founder must accept the [art bible](11_Visual_Art_Bible_and_Interface_Design.md) and reference scene before mass asset production. Historical graphic metadata inventory is not a binary migration or visual acceptance.
+
 ## Engineering slice procedure
 
 1. Read `$HOME/.codex/AGENTS.md` if present, game root AGENTS, nearest nested AGENTS, current state, current board, named contracts and source. Report HEAD/base, clean/dirty status, protected archive hash, allowed paths, exclusions and stop conditions. Never overwrite unrelated work.

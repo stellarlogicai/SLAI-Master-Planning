@@ -42,6 +42,11 @@ Planning recommendations, not final contracts: shared TypeScript engine, React w
 
 These new implementation-planning documents expand the existing conceptual roadmap. They pin the inspected ServicesOS Assistant source and define product-neutral reuse boundaries, modern engineering rules, release gates and controlled slices; no activation or extraction authorized.
 
+- [Visual art bible and interface design](11_Visual_Art_Bible_and_Interface_Design.md)
+- [Graphics asset production and visual QA](12_Graphics_Asset_Production_and_QA.md)
+
+The visual contracts elaborate SP-09, SP-17, SP-20 and SP-22: approved reference scene first, 2D character design, mode-specific tables, reusable cosmetic templates, historical asset metadata inventory and performance/visual QA. Proposed palette and budgets are not final approval.
+
 ## Shared-platform relationship
 
 Potential future reusable components: local SLM lifecycle, event-driven personality, scoped memory and moderation, audio/animation, creator branding and QA tools for GrowthAI Creator Studio, SLAI Assistant, SLAI Intelligence and Forge. See [GrowthAI](../05_GrowthAI/), [Platform Core](../15_SLAI_Platform_Core/), [company engineering method](../03_SLAI_Company/SLAI_AI_Assisted_Engineering_Operating_Model.md), [SLAIOS](../04_SLAIOS_Internal/) and [AntiCheat research](../10_AntiCheat_Security/). Game must run independently; do not require those future products or share production data/credentials. Verify rights to source, artwork, models, voices and other assets before commercial reuse.

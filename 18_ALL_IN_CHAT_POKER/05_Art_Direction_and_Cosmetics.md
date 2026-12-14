@@ -8,6 +8,10 @@ Related Commits: Historical recovery candidate `03b9acb802aff361a61386ddd86a3784
 Validation: Source review only; executable recovery and external approvals pending  
 Remaining Follow-Ups: See [Roadmap and validation](07_Roadmap_and_Validation.md).
 
+## Detailed production specifications (December 14, 2026)
+
+Read [visual art bible and interface design](11_Visual_Art_Bible_and_Interface_Design.md) and [graphics asset production and QA](12_Graphics_Asset_Production_and_QA.md) for concrete visual direction, surface layouts, asset templates, animation, historical binary inventory and acceptance gates. All artwork/style decisions remain subject to founder approval. No actual assets migrated or created.
+
 ## Visual reset
 
 Jamie's skill and quality expectations have increased since the original project. Treat old graphics as an archive/reference, not mandatory reuse. Recover behavior, reuse approved high-quality licensed assets, redesign presentation and replace obsolete/insecure infrastructure. No destructive asset cleanup. Premium cohesive indie-game quality rather than AI-generated collage. Initial direction: anime-style 2D Stellar, elegant expressive dealer, optional silver/blue/purple futuristic SLAI palette (proposal, not approved character sheet). 3D character is later optional, not a V1 blocker. Table can be polished 2D or hybrid with lightweight depth; choose after reference scene and performance proof.
