@@ -1,0 +1,77 @@
+# Stellar Poker V1 — controlled slice board and release gates
+
+Document Status: Complete planning draft — founder acceptance pending  
+Implementation Status: Parked / not authorized for coding  
+Last Updated: 2026-12-13  
+Implementation Repo: `stellarlogicai/Stellar-Poker`  
+Related Commits: recovery archive `57b42508f4f431f002212a12fe96440be1b0a36c`; original source `3da6541ea6fa9c0e142f32bef072acda7c96cae8`; ServicesOS reference `e01db4e3537f3f574afbc074b40d3bc6206f527c`  
+Validation: Source-based planning only; no application tests, builds or deployments  
+Remaining Follow-Ups: activation approval, final V1 delta audit, rights/secret review, executable recovery, stack and rules decisions.
+
+## Current state and first task
+
+All slices below BLOCKED — parked until Jamie authorizes. Historical archive integrity verified, not executable. Read the game repo AGENTS, current state, master planning and nearest future nested instructions. First authorized task is SP-00 only, read-only/source sandbox audit. No task scheduling, coding-agent delegation or branch creation now. A slice is accepted only after founder review, validation, documented state and approved commit; no automatic next slice. Recommended Codex model labels follow Jamie's task convention: Luna (docs/read-only audit), Terra (ordinary implementation/UI/tests), Sol (security, identity, rules/settlement, production/release, payments). Labels are workflow recommendations, not claims about available model menu. Use actual model capability at execution.
+
+## Dependency-ordered finish board
+
+| ID / suggested tier | Narrow deliverable | Depends on | Acceptance / stop condition |
+|---|---|---|---|
+| SP-00 Luna | Reconcile original snapshots, remaining assets/dependencies, rights/secrets, independent backup, capability inventory and source-pin manifest | Founder activation | Full audit report, backup verified, no real services; stop on missing rights/secret uncertainty |
+| SP-01 Terra | Minimal workspace, package/toolchain pin, strict TS, lint/test/build/CI, synthetic fixtures, root/nested agents and test instructions | 00 | Clean build/tests, CI blocks failures, no app behavior or dependencies from legacy admin/Helm |
+| SP-02 Sol | Typed card/deck/hand evaluators and game-mode contracts | 01 | Independent golden cases, unbiased secure shuffle, invalid deck tests, injected RNG; no network |
+| SP-03 Sol | Hold'em pure state machine, turns, pot settlement incl side pots/short all-ins/ties | 02 | Exact deterministic transitions and conservation/replay/fuzz tests, no rank-multiplier payout |
+| SP-04 Sol | Blackjack engine + mode-specific virtual payouts | 02 | Approved rules fixtures incl ace/split/double/push/dealer, no cross-mode behavior |
+| SP-05 Luna/Terra | Video/draw forensic rules decision then separate engine only if approved | 00/02 | Evidence of intended mode, explicit rules and fixtures; defer if ambiguous |
+| SP-06 Sol | Firebase auth, exact account links, room membership/role contracts + isolated emulators | 01 | Auth/roles allow/deny, two communities, revoked membership, no default fallback |
+| SP-07 Sol | Authoritative game commands, private/public projections, transaction versioning and free-chip ledger | 03/06 | Concurrent/replayed/stale action, unauthorized private reads, no negative/duplicate balance, no client writes to authority |
+| SP-08 Sol | Durable deadlines, event outbox, restart/reconnect/refund recovery | 07 | Crash/retry/order tests, next hand not affected by old timer, stale UI state honest |
+| SP-09 Terra | Art bible + one polished table/Stellar/OBS reference, UI tokens and responsive prototype | 00 | Founder approves scene and character design; check readability and hardware before mass art |
+| SP-10 Terra | Web lobby/room/play/companion and public-safe spectator view | 07–09 | Full free-play hand across two clients, accessible keyboard/mobile, reconnect, no secret data in spectator |
+| SP-11 Sol | Discord linked commands/room integration | 06–10 | Verified signature/identity/replay/rate limits, voice night works with private browser hands |
+| SP-12 Sol | Twitch chat integration + OBS projection | 06–10 | Mixed inputs, one canonical command processor, no hidden cards/chat leaks; platform validation |
+| SP-13 Terra | Desktop shell shared renderer and isolated IPC | 09–10 | Packaging prototype, renderer isolation, no arbitrary shell, mock local service, no live auto-update |
+| SP-14 Terra | Stellar skill registry, event adapter, evidence/typed context, templates | 07–10 | Deterministic facts/recap/host with zero model calls, no cross-room scope, no authority |
+| SP-15 Terra | Local model provider abstraction + selected-model manager | 13–14 | Mock/real opt-in bench, hashes/licenses, canceled install/update/rollback, no game blocking |
+| SP-16 Sol | Scoped local memory, approved personality settings and deletion/export | 14–15 | Isolation, retention, prompt-injection tests, model swap preserves persona, no secret cards |
+| SP-17 Terra | 2D Stellar layered animation, local/browser voice and caption queue | 09/13–15 | Approved rig, event/viseme timing, mute/reduced-motion/fallback, OBS load benchmark |
+| SP-18 Sol | Optional encrypted personality backup | 16 | Consent, versioned restore/delete/keys/quotas, deny other communities, no raw chat/weights default |
+| SP-19 Terra | Profiles, friends, leaderboard/stats, seat management and supported modes UI | 04/10 | Canonical IDs, verified completed rounds, privacy, no inflated/misleading records |
+| SP-20 Sol/Terra | Cosmetic catalog/entitlements/loadouts, AIC separation, asset sets | 09/10/17 | Authorized item ownership, separate ledgers, zero gameplay effect, free test grants only; no purchases |
+| SP-21 Terra/Sol | Tournament framework (free-only, scoped after normal games) | 07–08/19 | Exact bracket/table/advancement/recovery; no valuable prizes or paid entry |
+| SP-22 Sol | Integrated security, performance/cost, installer release and deployment readiness | accepted intended V1 slices | full test/CI/build/security evidence, backups, rollback, environment approval, manual hardware |
+| SP-23 Terra | Founder/friend private beta and bug stabilization | 22 | Consent, complete real poker nights, usability/OBS feedback; all P0/P1 resolved, explicit acceptance |
+| SP-24 Sol | Public free-play V1 release candidate / separate release approval | 23 | final versioned evidence, no unresolved release blockers; exact staging/prod target approval |
+| SP-C1 Sol | AIC purchase commerce, only after legal/provider approval | 20/24 | independent reviewed payment design, webhook idempotency, refund and ledger tests; defer if prohibited |
+| SP-C2 Terra | Creator packs/partnership controls and free-entry charity tools | 20/24 | rights/agreements, verified fundraising labels, no donation-required access, review before outreach/spend |
+
+SP-04 can be implemented after the Hold'em vertical slice; SP-05 and SP-21 can be post-V1 if needed, but preserve all recovered behavior in roadmap. Optional encrypted backup, full store and second/third mode need explicit release scope decision. No real-money betting or donation-required/prediction wagering in this board; separate regulated planning gate. Cross-product extraction is a separate approval, not implicit SP dependency. These are proposed slices, not commitments. Re-estimate after SP-00/02/09, no deadline guarantee. Earlier 175–325 productive-hour estimate is provisional and omits uncertain dependencies, third-mode depth, professional artwork and legal/platform approval; broader polished multi-game release may exceed it.
+
+## Engineering slice procedure
+
+1. Read `$HOME/.codex/AGENTS.md` if present, game root AGENTS, nearest nested AGENTS, current state, current board, named contracts and source. Report HEAD/base, clean/dirty status, protected archive hash, allowed paths, exclusions and stop conditions. Never overwrite unrelated work.
+2. Reproduce defect or establish failing behavior/fixture before repair. Change one bounded capability. Exact typed contracts, canonical IDs, no unsafe fallback or global state. Keep logs/fixtures synthetic.
+3. Run focused tests, relevant full suites, lint/typecheck/build, emulator rules + negative paths where affected, diff check, secret scan and archive hash parity. Use real scripts, no arbitrary retries/skip or inflated timeout to hide failures. Report exact counts and warnings; no invented success. If tooling not yet exists, implement validation in approved foundation slice.
+4. Founder reviews game behavior/visuals and security changes. Review diff and dependency/lock changes; no destructive changes outside scope. Capture rollback and release evidence. Update current state and board with exact SHA, status and next slice; no claims beyond tests.
+5. Commit only when explicitly authorized, no force pushes/deploys/reset/rebase/merges, no live providers without exact approval. Preserve immutable historical paths and previous accepted checkpoints. If blocked, leave exact handoff, not a vague almost-done report.
+
+## V1 acceptance matrix
+
+| Boundary | Required evidence |
+|---|---|
+| Rules | known independent hand/blackjack cases, mode-specific settlement, all-ins/side pots/ties, card uniqueness, chip conservation, timeout/aborted hand, property/fuzz testing |
+| Authorization | exact canonical actor + room + seat, other-community/other-player denial, revocation/rejoin, A/B/A stale state, hidden cards absent from logs/AI/OBS/public data |
+| Commands | two simultaneous tables, concurrent input, duplicated/out-of-order retries, stale version, unknown outcomes and restart, exact idempotency |
+| UI | desktop/mobile/OBS/focus/keyboard/contrast/reduced motion, no fake success, no private hand in capture, failed model still plays |
+| Intelligence | validated public facts and bounded plans, no provider call on deterministic truth, local fallback, prompt injection, unauthorized action denial, no game changes by model |
+| Local system | installer integrity, signed update design, model download/checksum/rollback, IPC and loopback scope, local secret store, actual resource and OBS performance |
+| Memory/backup | scope/consent/retention/export/delete, persona persists across model changes, encryption/restore and lost key behavior if enabled |
+| Cosmetics/commerce | loadout validation, no benefit or AIC wager, purchase disabled unless approved, refunds/receipts and duplicate events if enabled |
+| Release | green required CI, no hidden failures, exact source/target, manual beta, cost and incident response, rollback and founder acceptance |
+
+Definition of done: an approved slice is implemented, validated and reviewed, exact evidence recorded and accepted commit linked. V1 is a coherent supported set, not every historical concept. Maintain explicit planned/implemented/validated/accepted/released statuses. A passing build alone is not beta acceptance. Record any scope reduction as founder decision.
+
+## First Codex prompt (for later authorization only)
+
+Recommended model: Luna — read-only forensic inventory and evidence, no code changes.
+
+Goal: reconcile the January 9 archived 45 files against original full tree and identify exact minimum dependencies, rights and test fixtures to recover the first free-play mode plus Acey behavior. Read project/global/root/nested instructions and current-state/finish-board/modernization/intelligence docs. Inspect original repo read-only and the archive; list missing dependencies, game variants and intended payouts, later relevant changes, potential credentials by path only, assets/license provenance and old test limitations. Do not modify any repository, run legacy install/start scripts, expose secrets, use production, deploy, purchase, or edit ServicesOS. Acceptance: pinned source/manifest, gap map with evidence, proposed sandbox commands and expected outputs, stop conditions and recommended SP-01 scope. Report exact refs, files inspected, blockers and validation not run. Stop on permission or rights uncertainty. No commit or next slice without approval.

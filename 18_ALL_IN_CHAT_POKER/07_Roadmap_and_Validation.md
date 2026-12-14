@@ -8,6 +8,10 @@ Related Commits: Historical recovery candidate `03b9acb802aff361a61386ddd86a3784
 Validation: Source review only; executable recovery and external approvals pending  
 Remaining Follow-Ups: See [Roadmap and validation](07_Roadmap_and_Validation.md).
 
+## Detailed implementation planning
+
+For execution planning use [Modernization contract](08_Modernization_Implementation_Contract.md), [Intelligence reuse](09_SLAI_Intelligence_Reuse_Contract.md) and [slice board](10_V1_Slice_Board_and_Acceptance.md). They refine this conceptual roadmap and capture the January 9 recovery checkpoint. No activation authorized.
+
 ## Activation
 
 Parked until Jamie explicitly promotes a bounded recovery effort, ServicesOS has customer-ready stability and sufficient revenue/capacity, and no conflict with the broader roadmap. Preserve current SLAI priorities; not a new ranking. First beta candidate is founder's friend's Discord poker night, subject to consent. No code now.

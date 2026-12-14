@@ -316,7 +316,7 @@ Status: Parked / future roadmap only. No approved implementation, purchase, part
 
 **Stellar Poker** (founder-selected revival name) — parked recovery and modernization of the historical browser-based community poker/blackjack game and Acey personality. [Private recovery repository](https://github.com/stellarlogicai/Stellar-Poker); verified January 9 historical reference archive only, not runnable or validated. Private Discord poker nights, optional Twitch/OBS/chat participation, browser and downloadable streamer client, Netlify/Firebase migration, secure private hands, 2D anime-style Stellar, selected-model local inference, local personality memory and optional encrypted backup, AIC cosmetic currency, creator-branded graphics, and future gated charity/real-money concepts.
 
-Start with `18_ALL_IN_CHAT_POKER/README.md`. Source audit pins historical and current commits; dedicated docs cover architecture, art/cosmetics, commerce, compliance and staged recovery gates. Helm remains separate. No code, wagering, payments, sponsorship or deployment authorized. ServicesOS remains priority one.
+Start with `18_ALL_IN_CHAT_POKER/README.md`. Detailed modernization implementation contract (`08_Modernization_Implementation_Contract.md`), source-pinned ServicesOS intelligence reuse (`09_SLAI_Intelligence_Reuse_Contract.md`), and controlled V1 slice board (`10_V1_Slice_Board_and_Acceptance.md`) define the parked execution path. Source audit pins historical and current commits; dedicated docs cover architecture, art/cosmetics, commerce, compliance and staged recovery gates. Helm remains separate. No code, wagering, payments, sponsorship or deployment authorized. ServicesOS remains priority one.
 
 Status: Parked / future planning only.
 

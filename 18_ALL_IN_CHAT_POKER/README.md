@@ -36,6 +36,12 @@ Planning recommendations, not final contracts: shared TypeScript engine, React w
 - [Creator business model, charity and compliance](06_Creator_Commerce_and_Charity.md)
 - [Roadmap, acceptance gates and risk register](07_Roadmap_and_Validation.md)
 
+- [Modernization implementation contract](08_Modernization_Implementation_Contract.md)
+- [SLAI Intelligence reuse contract](09_SLAI_Intelligence_Reuse_Contract.md)
+- [V1 slice board and acceptance](10_V1_Slice_Board_and_Acceptance.md)
+
+These new implementation-planning documents expand the existing conceptual roadmap. They pin the inspected ServicesOS Assistant source and define product-neutral reuse boundaries, modern engineering rules, release gates and controlled slices; no activation or extraction authorized.
+
 ## Shared-platform relationship
 
 Potential future reusable components: local SLM lifecycle, event-driven personality, scoped memory and moderation, audio/animation, creator branding and QA tools for GrowthAI Creator Studio, SLAI Assistant, SLAI Intelligence and Forge. See [GrowthAI](../05_GrowthAI/), [Platform Core](../15_SLAI_Platform_Core/), [company engineering method](../03_SLAI_Company/SLAI_AI_Assisted_Engineering_Operating_Model.md), [SLAIOS](../04_SLAIOS_Internal/) and [AntiCheat research](../10_AntiCheat_Security/). Game must run independently; do not require those future products or share production data/credentials. Verify rights to source, artwork, models, voices and other assets before commercial reuse.
