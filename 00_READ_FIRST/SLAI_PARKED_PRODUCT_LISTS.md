@@ -320,6 +320,18 @@ Planning folder:
 
 ---
 
+## 10. SLAI Home
+
+Status: Parked / future roadmap
+
+Purpose: Local-first intelligent property management, physical security, energy, climate, environmental monitoring and future optional qualified emergency monitoring; later potential enterprise facility protection and public commercialization.
+
+Planning folder: [17_SLAI_Home](../17_SLAI_Home/README.md).
+
+Promotion trigger: ServicesOS stability and available financial/development capacity, explicit founder approval, bounded scope and validated integration/safety requirements. No procurement, coding or partnership authorized by planning. Enterprise IP protection remains layered with independent cybersecurity and SLAIOS governance.
+
+---
+
 # Promotion Rules
 
 A parked list can become live only if it passes at least one of these tests:
@@ -351,6 +363,7 @@ Parked:
 8. FutureAI Research
 9. SLAI Internal OS
 10. GrowOS / GreenhouseOS
+11. SLAI Home
 
 Founder rule:
 

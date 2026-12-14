@@ -2,7 +2,7 @@
 
 Document Status: Living Index  
 Implementation Status: Active Planning Reference  
-Last Updated: 2026-10-03  
+Last Updated: 2026-12-13  
 Repository: `stellarlogicai/SLAI-Master-Planning`  
 Primary Active Build: ServicesOS
 
@@ -303,6 +303,14 @@ Distinction:
 - `16_SLAI_Company_Engine/` explains how those systems and data sources work together as one internal company engine.
 
 Status: Future planning only.
+
+## `17_SLAI_Home/`
+
+Future local-first residential and property intelligence platform, with a possible later enterprise facility-security extension. Includes HomeBase, local SLAI Intelligence, property digital twin, security/access, emergency monitoring, energy and climate, environment, Universal IM/maintenance, hardware integration, remote-first IP protection and commercial strategy.
+
+Start with `17_SLAI_Home/README.md`. Detailed concept documents cover product vision, architecture/intelligence, security/safety/monitoring, energy/climate/property, hardware/integration, enterprise/commercial strategy and gated validation roadmap.
+
+Status: Parked / future roadmap only. No approved implementation, purchase, partnership, pricing or activation order. ServicesOS remains priority one. The existing SLAI Security Foundation remains the canonical digital security foundation; SLAIOS governs company operations and Forge executes within its authorized boundaries.
 
 ## `99_Archive/`
 
