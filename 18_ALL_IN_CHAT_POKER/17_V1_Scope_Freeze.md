@@ -39,3 +39,13 @@ Release requirements: independent rules/settlement fixtures and fuzz; secure shu
 Sabotage and Custom Workshop use independent opt-in mode namespaces and immutable rules versions, tested effects and free equal access. No modifying standard rules or adding arbitrary scripts. Begin with bounded preset builder before public sharing or advanced new rules; natural-language assistance only drafts validated config for host review. Separate leaderboards and consent. New task IDs after activation (proposed SP-X1 Sabotage mechanics, SP-X2 custom preset builder, SP-X3 optional sharing/AI-assisted drafts). No dependency on V1 or paid store. Record experimental playtest outcomes before expanding. Preserve founder idea now, not a new active build.
 
 Planning closure: baseline specs now exist for product, recovery, architecture, intelligence, visuals, game rules, onboarding, character, economics and scope. Remaining uncertainties need evidence and founder decisions, not endless paper planning. First future task SP-00 only, no code or delegation until explicit approval. Follow SLAI operating method and current-state rules. Re-estimate based on actual recovery and workload. No new roadmap ranking.
+
+## Additional planning closure references
+
+- [Community safety, moderation and fair play](19_Community_Safety_and_Moderation.md)
+- [Player progression and nonmonetary rewards](20_Player_Progression_and_Rewards.md)
+- [Desktop installation, local runtime and updates](21_Desktop_Installation_and_Updates.md)
+- [Community engagement and reusable event intelligence](22_Community_Engagement_Engine.md)
+- [Launch, beta validation and operational support](23_Launch_and_Operational_Support.md)
+
+These drafts clarify acceptance, not scope expansion. Required safety, desktop integrity (if supported) and launch readiness are gates; expanded rewards and engagement remain optional/post-V1 by default. Founder freeze acceptance and activation remain pending.

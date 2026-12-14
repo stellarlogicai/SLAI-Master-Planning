@@ -87,3 +87,13 @@ Definition of done: an approved slice is implemented, validated and reviewed, ex
 Recommended model: Luna — read-only forensic inventory and evidence, no code changes.
 
 Goal: reconcile the January 9 archived 45 files against original full tree and identify exact minimum dependencies, rights and test fixtures to recover the first free-play mode plus Acey behavior. Read project/global/root/nested instructions and current-state/finish-board/modernization/intelligence docs. Inspect original repo read-only and the archive; list missing dependencies, game variants and intended payouts, later relevant changes, potential credentials by path only, assets/license provenance and old test limitations. Do not modify any repository, run legacy install/start scripts, expose secrets, use production, deploy, purchase, or edit ServicesOS. Acceptance: pinned source/manifest, gap map with evidence, proposed sandbox commands and expected outputs, stop conditions and recommended SP-01 scope. Report exact refs, files inspected, blockers and validation not run. Stop on permission or rights uncertainty. No commit or next slice without approval.
+
+## Final planning closure sub-gates (parked)
+
+- [Community safety, moderation and fair play](19_Community_Safety_and_Moderation.md)
+- [Player progression and nonmonetary rewards](20_Player_Progression_and_Rewards.md)
+- [Desktop installation, local runtime and updates](21_Desktop_Installation_and_Updates.md)
+- [Community engagement and reusable event intelligence](22_Community_Engagement_Engine.md)
+- [Launch, beta validation and operational support](23_Launch_and_Operational_Support.md)
+
+MS, PR, DI, CE and OP sub-gates refine existing SP slices only. Baseline moderation, signed desktop release integrity and operational support are release gates; expanded progression and engagement remain optional/post-V1. No new activation or scope approval.

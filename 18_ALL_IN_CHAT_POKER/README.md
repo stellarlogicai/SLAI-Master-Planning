@@ -2,7 +2,7 @@
 
 Document Status: Complete (planning capture; design remains subject to review)  
 Implementation Status: Planned / Parked  
-Last Updated: 2026-12-13  
+Last Updated: 2026-12-14  
 Implementation Repo: `stellarlogicai/Stellar-Poker` (private, parked recovery archive); historical source `Mercetti/ALL-IN-CHAT-POKER`  
 Related Commits: Historical recovery candidate `03b9acb802aff361a61386ddd86a378494ff095a`; reviewed HEAD `387516a042469729419cf9d05b97cd835b7d2476`  
 Validation: Source review only; executable recovery and external approvals pending  
@@ -56,6 +56,16 @@ The visual contracts elaborate SP-09, SP-17, SP-20 and SP-22: approved reference
 Founder direction December 14: published standard rules for traditional games; separate Sabotage and custom-game concept. Post-V1 experimental defaults, no paid abilities or arbitrary code. Planning closure draft: five remaining topics documented; scope acceptance, actual rules verification and activation remain pending.
 
 - [Stellar voice listener and private audio](18_Stellar_Voice_and_Private_Audio.md) — game adapter for the [shared SLAI Voice Engine](../15_SLAI_Platform_Core/SLAI_Voice_Engine_and_Communication_Intelligence.md); optional V1 candidate subject to routing and hardware tests. No activation.
+
+## Final five planning specifications
+
+- [Community safety, moderation and fair play](19_Community_Safety_and_Moderation.md)
+- [Player progression and nonmonetary rewards](20_Player_Progression_and_Rewards.md)
+- [Desktop installation, local runtime and updates](21_Desktop_Installation_and_Updates.md)
+- [Community engagement and reusable event intelligence](22_Community_Engagement_Engine.md)
+- [Launch, beta validation and operational support](23_Launch_and_Operational_Support.md)
+
+These planning drafts refine existing slice gates without activating them. Basic safety and operational readiness apply to supported V1 features; advanced progression, engagement and shared-module extraction remain optional or post-V1. Final V1 scope and founder acceptance remain pending. ServicesOS remains priority one.
 
 ## Shared-platform relationship
 
