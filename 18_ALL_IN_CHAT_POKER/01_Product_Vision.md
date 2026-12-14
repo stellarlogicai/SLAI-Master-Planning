@@ -2,9 +2,9 @@
 
 Document Status: Complete (planning capture; design remains subject to review)  
 Implementation Status: Planned / Parked  
-Last Updated: 2026-12-13  
-Implementation Repo: Historical reference `Mercetti/ALL-IN-CHAT-POKER`; revival location TBD  
-Related Commits: Historical recovery candidate `03b9acb802aff361a61386ddd86a378494ff095a`; reviewed HEAD `387516a042469729419cf9d05b97cd835b7d2476`  
+Last Updated: 2026-12-14  
+Implementation Repo: `stellarlogicai/Stellar-Poker` (parked revival); historical reference `Mercetti/ALL-IN-CHAT-POKER`  
+Related Commits: Preferred forensic recovery source `3da6541ea6fa9c0e142f32bef072acda7c96cae8` (January 9, 2026); protected archive `57b42508f4f431f002212a12fe96440be1b0a36c`; earlier December 28 candidate `03b9acb802aff361a61386ddd86a378494ff095a` and historical reviewed HEAD `387516a042469729419cf9d05b97cd835b7d2476` retained as evidence.  
 Validation: Source review only; executable recovery and external approvals pending  
 Remaining Follow-Ups: See [Roadmap and validation](07_Roadmap_and_Validation.md).
 
@@ -34,6 +34,8 @@ Host signs in, creates private room, chooses rules and cosmetics, optionally lin
 Open-hand games such as appropriate blackjack variants may permit chat-only play. Texas Hold'em/five-card draw require an authenticated private hand view. No public whisper replacement that exposes hidden cards. Twitch Extension is a possible later in-page private interface after platform review; companion page first. Whispers are unreliable and should not be required. Synchronize by hand ID, table version and deadlines, not video timing; consider broadcast delay. One player identity across website, chat and desktop, with one canonical command path.
 
 ## Scope
+
+The feature inventory below preserves product direction; the [V1 scope baseline](17_V1_Scope_Freeze.md) and [slice board](10_V1_Slice_Board_and_Acceptance.md) govern proposed release inclusion and sequencing. Private friend beta is a smaller supported subset than public free-play V1. Neither is authorized by this document.
 
 First prove a single complete free-play mode with friends, then restore validated blackjack/poker variants, streamer/Discord commands, profiles, stats, leaderboards, private lobbies and cosmetics. Original tournament/AI-player ideas are recoverable candidates, not mandatory first release. Do not add cash-out, purchasable betting balances, spectator wagering, paid-entry tournaments, broad AI governance or unrelated mobile admin applications. Charity-event planning is preserved separately. No launch date established.
 

@@ -4,7 +4,7 @@
 **Repository:** stellarlogicai/Stellar-Poker; protected 45-file archive unchanged.  
 **Authority:** Founder requested local listening and streamer-only essential speech; shared capability. No coding or live microphone/OBS changes authorized.
 
-Use the canonical [SLAI Voice Engine and Communication Intelligence](../15_SLAI_Platform_Core/SLAI_Voice_Engine_and_Communication_Intelligence.md). This document defines the game's adapter, not a second voice platform. Proposed V1: optional local push-to-talk STT and basic verified public/private TTS separation, conditional on prototype and founder scope freeze. Browser-only gameplay, text controls and deterministic host always work. Wake word, continuous conversation and advanced interruption scheduling later unless approved after tests. No extra active slice or change to ServicesOS/Core V1.
+Use the canonical [SLAI Voice Engine and Communication Intelligence](../15_SLAI_Platform_Core/SLAI_Voice_Engine_and_Communication_Intelligence.md). This document defines the game's adapter, not a second voice platform. Proposed V1: optional local push-to-talk STT and basic verified public/private TTS separation, conditional on prototype and founder scope freeze. Browser-only gameplay, text controls and deterministic host always work. Ordinary public Stellar speech/captions are owned by SP-17 and do not require microphone access or a private output route. The conditional extension covers local recognition and private/public route separation; if the private route is unverified use authorized private text, never public speech. Wake word, continuous conversation and advanced interruption scheduling later unless approved after tests. No extra active slice or change to ServicesOS/Core V1.
 
 ## Host experience
 

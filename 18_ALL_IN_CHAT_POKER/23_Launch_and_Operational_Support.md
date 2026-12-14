@@ -20,8 +20,10 @@ ServicesOS customer-ready V1 remains priority one. Stellar Poker cannot advance 
 | Internal vertical slice | One Hold'em profile, deterministic rules/settlement, isolated emulator, two clients, private hands, reconnect and no live commerce |
 | Private friend beta candidate | SP-22 acceptance for chosen subset; private rooms, browser/mobile, Discord workflow, public OBS, deterministic host, documented recovery; controlled invite only |
 | SP-23 beta stabilization | Consented real sessions, structured feedback, bug regression, no P0/P1 blockers, founder accepts supported subset |
-| SP-24 public free-play candidate | Final scope, tested modes/integrations/desktop, security, accessibility, support readiness, measured cost and exact target/artifact review |
+| SP-24 public free-play candidate | Accepted SP-23 beta, all approved public-scope slices and refreshed SP-22 public-candidate evidence; tested included modes/integrations/desktop, security, accessibility, support readiness, measured cost and exact target/artifact review |
 | Separately gated commercial | SP-C1/C2 review and explicit approval for approved cosmetic commerce, creator agreements or free-entry fundraising; no wagering or cash-out |
+
+The private beta and public candidate have separate scope/evidence records under [V1 scope](17_V1_Scope_Freeze.md) and [slice board](10_V1_Slice_Board_and_Acceptance.md). Apply the full relevant release checklist to each candidate; installer signing, optional model/backup and microphone/private-audio route tests are required only if their capability is included, and excluded paths must be disabled/unreachable where applicable. A browser-only beta is not desktop release evidence. No skipped security, identity, private-hand or game-integrity checks. Public release requires updated evidence for expanded scope, not reuse of beta approval alone.
 
 Founder chooses number and cadence of beta sessions after activation; proposal: at least two independent real sessions including a reconnect/timeout scenario, without manufacturing evidence or using unconsenting viewers. The founder's friend is a possible tester, not confirmed. No launch date or service-level promise. Do not treat source hashes or passing unit tests as customer acceptance.
 

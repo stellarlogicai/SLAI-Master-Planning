@@ -2,9 +2,9 @@
 
 Document Status: Complete (planning capture; design remains subject to review)  
 Implementation Status: Planned / Parked  
-Last Updated: 2026-12-13  
-Implementation Repo: Historical reference `Mercetti/ALL-IN-CHAT-POKER`; revival location TBD  
-Related Commits: Historical recovery candidate `03b9acb802aff361a61386ddd86a378494ff095a`; reviewed HEAD `387516a042469729419cf9d05b97cd835b7d2476`  
+Last Updated: 2026-12-14  
+Implementation Repo: `stellarlogicai/Stellar-Poker` (parked revival); historical reference `Mercetti/ALL-IN-CHAT-POKER`  
+Related Commits: Preferred forensic recovery source `3da6541ea6fa9c0e142f32bef072acda7c96cae8` (January 9, 2026); protected archive `57b42508f4f431f002212a12fe96440be1b0a36c`; earlier December 28 candidate `03b9acb802aff361a61386ddd86a378494ff095a` and historical reviewed HEAD `387516a042469729419cf9d05b97cd835b7d2476` retained as evidence.  
 Validation: Source review only; executable recovery and external approvals pending  
 Remaining Follow-Ups: See [Roadmap and validation](07_Roadmap_and_Validation.md).
 
@@ -14,7 +14,7 @@ The January 9, 2026 commit [`3da6541ea6fa9c0e142f32bef072acda7c96cae8`](https://
 
 January 9 source includes full betting/round actions, 269-line poker and 492-line blackjack mode modules, 1,468-line database with friends and other historical tables, 418-line Acey engine (personality, dynamic phrase learning, in-memory session summaries and tone/streaks, model routing and fallback), 119-line Acey websocket, 168-line TTS router and existing bot/UI. WebSocket broadcast lacks sufficient session isolation, client GET vs server POST TTS mismatch, biased deck sort and rank-multiplier payouts need mode-specific correction. Video poker/five-card draw is suggested by original landing copy, hold/draw controls and deck helpers; independent playable mode not established. Historical references are not tested implementations.
 
-Jamie selected Stellar Poker and created the private revival repo. [Verified archive commit `57b42508f4f431f002212a12fe96440be1b0a36c`](https://github.com/stellarlogicai/Stellar-Poker/commit/57b42508f4f431f002212a12fe96440be1b0a36c) contains 45 byte-identical selected text files under historical/2026-01-09/; all 45 Git blob hashes match source. [Manifest](https://github.com/stellarlogicai/Stellar-Poker/blob/main/RECOVERY_MANIFEST.md) lists hashes and exclusions. No full history clone, binary assets, env/cookies, live data, standalone admin/Helm/deployment automation or executable app imported. Legacy monolith still contains embedded admin code; reference only. Heuristic credential screening is not a full audit. Source rights and dependencies need review; no execution, tests or builds run. Original repository unchanged. Provisional revised estimate 175–325 productive engineering hours, subject to executable recovery, bounded scope, art quality and approvals; not a commitment. No active development authorization.
+Jamie selected Stellar Poker and created the private revival repo. [Verified archive commit `57b42508f4f431f002212a12fe96440be1b0a36c`](https://github.com/stellarlogicai/Stellar-Poker/commit/57b42508f4f431f002212a12fe96440be1b0a36c) contains 45 byte-identical selected text files under historical/2026-01-09/; all 45 Git blob hashes match source. [Manifest](https://github.com/stellarlogicai/Stellar-Poker/blob/main/RECOVERY_MANIFEST.md) lists hashes and exclusions. No full history clone, binary assets, env/cookies, live data, standalone admin/Helm/deployment automation or executable app imported. Legacy monolith still contains embedded admin code; reference only. Heuristic credential screening is not a full audit. Source rights and dependencies need review; no execution, tests or builds run. Original repository unchanged. Historical revised estimate 175–325 productive engineering hours is retained as evidence of earlier assumptions only; it is not a current forecast or commitment. Re-estimate after SP-00 recovery, SP-02 rules and SP-09 visual benchmark with the final supported scope. No active development authorization.
 
 ## Evidence and limitations
 

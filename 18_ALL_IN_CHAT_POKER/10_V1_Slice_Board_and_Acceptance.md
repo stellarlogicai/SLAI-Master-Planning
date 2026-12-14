@@ -10,7 +10,7 @@ Remaining Follow-Ups: activation approval, final V1 delta audit, rights/secret r
 
 ## Current state and first task
 
-All slices below BLOCKED — parked until Jamie authorizes. Historical archive integrity verified, not executable. Read the game repo AGENTS, current state, master planning and nearest future nested instructions. First authorized task is SP-00 only, read-only/source sandbox audit. No task scheduling, coding-agent delegation or branch creation now. A slice is accepted only after founder review, validation, documented state and approved commit; no automatic next slice. Recommended Codex model labels follow Jamie's task convention: Luna (docs/read-only audit), Terra (ordinary implementation/UI/tests), Sol (security, identity, rules/settlement, production/release, payments). Labels are workflow recommendations, not claims about available model menu. Use actual model capability at execution.
+All slices below BLOCKED — parked until Jamie authorizes. Historical archive integrity verified, not executable. Read the game repo AGENTS, current state, master planning and nearest future nested instructions. First task eligible for separate founder authorization is SP-00 only: read-only source audit and backup/sandbox plan; execution or creation of a backup/sandbox requires explicit bounded authorization. No task is authorized now. No task scheduling, coding-agent delegation or branch creation now. A slice is accepted only after founder review, validation, documented state and approved commit; no automatic next slice. Recommended Codex model labels follow Jamie's task convention: Luna (docs/read-only audit), Terra (ordinary implementation/UI/tests), Sol (security, identity, rules/settlement, production/release, payments). Labels are workflow recommendations, not claims about available model menu. Use actual model capability at execution.
 
 ## Dependency-ordered finish board
 
@@ -38,13 +38,13 @@ All slices below BLOCKED — parked until Jamie authorizes. Historical archive i
 | SP-19 Terra | Profiles, friends, leaderboard/stats, seat management and supported modes UI | 04/10 | Canonical IDs, verified completed rounds, privacy, no inflated/misleading records |
 | SP-20 Sol/Terra | Cosmetic catalog/entitlements/loadouts, AIC separation, asset sets | 09/10/17 | Authorized item ownership, separate ledgers, zero gameplay effect, free test grants only; no purchases |
 | SP-21 Terra/Sol | Tournament framework (free-only, scoped after normal games) | 07–08/19 | Exact bracket/table/advancement/recovery; no valuable prizes or paid entry |
-| SP-22 Sol | Integrated security, performance/cost, installer release and deployment readiness | accepted intended V1 slices | full test/CI/build/security evidence, backups, rollback, environment approval, manual hardware |
-| SP-23 Terra | Founder/friend private beta and bug stabilization | 22 | Consent, complete real poker nights, usability/OBS feedback; all P0/P1 resolved, explicit acceptance |
-| SP-24 Sol | Public free-play V1 release candidate / separate release approval | 23 | final versioned evidence, no unresolved release blockers; exact staging/prod target approval |
+| SP-22 Sol | Integrated readiness for the explicitly selected beta or public candidate subset | accepted slices required by that candidate | full applicable test/CI/build/security evidence, backups, rollback, environment approval; installer, integrations and hardware evidence when included |
+| SP-23 Terra | Founder/friend private beta and bug stabilization | SP-22 beta-subset gate | Consent, complete real poker nights, usability/OBS feedback; all P0/P1 resolved, explicit acceptance of beta subset |
+| SP-24 Sol | Public free-play V1 release candidate / separate release approval | accepted SP-23 beta and all approved public-scope slices; refreshed SP-22 public-candidate gate | final versioned evidence for entire approved public scope, no unresolved release blockers; exact staging/prod target approval |
 | SP-C1 Sol | AIC purchase commerce, only after legal/provider approval | 20/24 | independent reviewed payment design, webhook idempotency, refund and ledger tests; defer if prohibited |
 | SP-C2 Terra | Creator packs/partnership controls and free-entry charity tools | 20/24 | rights/agreements, verified fundraising labels, no donation-required access, review before outreach/spend |
 
-SP-04 can be implemented after the Hold'em vertical slice; SP-05 and SP-21 can be post-V1 if needed, but preserve all recovered behavior in roadmap. Optional encrypted backup, full store and second/third mode need explicit release scope decision. No real-money betting or donation-required/prediction wagering in this board; separate regulated planning gate. Cross-product extraction is a separate approval, not implicit SP dependency. These are proposed slices, not commitments. Re-estimate after SP-00/02/09, no deadline guarantee. Earlier 175–325 productive-hour estimate is provisional and omits uncertain dependencies, third-mode depth, professional artwork and legal/platform approval; broader polished multi-game release may exceed it.
+SP-04 can be implemented after the Hold'em vertical slice; SP-05 and SP-21 can be post-V1 if needed, but preserve all recovered behavior in roadmap. Optional encrypted backup, full store and second/third mode need explicit release scope decision. No real-money betting or donation-required/prediction wagering in this board; separate regulated planning gate. Cross-product extraction is a separate approval, not implicit SP dependency. These are proposed slices, not commitments. Re-estimate after SP-00/02/09, no deadline guarantee. Earlier 175–325 productive-hour estimate is historical and superseded as a current forecast; it was provisional and omits uncertain dependencies, third-mode depth, professional artwork and legal/platform approval; broader polished multi-game release may exceed it.
 
 ## Visual production sub-gates
 
@@ -56,7 +56,7 @@ See [mode contracts](13_Game_Mode_Contracts.md), [host onboarding](14_Streamer_C
 
 ## Voice sub-gates
 
-[Stellar voice adapter](18_Stellar_Voice_and_Private_Audio.md) refines SP-13/14/15/17/22; VE-01–03 proposed local PTT, recognition and verified routing, not independently activated. Voice scope conditional; no wake word/continuous listening before approval and measured validation.
+[Stellar voice adapter](18_Stellar_Voice_and_Private_Audio.md) refines SP-13/14/15/17/22; VE-01–03 proposed local PTT, recognition and verified routing, not independently activated. SP-17 owns ordinary public Stellar speech output/captions with deterministic fallback; VE-01–03 are conditional extensions for microphone recognition and separate verified private/public routes. No wake word/continuous listening before approval and measured validation.
 
 ## Engineering slice procedure
 
@@ -96,4 +96,14 @@ Goal: reconcile the January 9 archived 45 files against original full tree and i
 - [Community engagement and reusable event intelligence](22_Community_Engagement_Engine.md)
 - [Launch, beta validation and operational support](23_Launch_and_Operational_Support.md)
 
-MS, PR, DI, CE and OP sub-gates refine existing SP slices only. Baseline moderation, signed desktop release integrity and operational support are release gates; expanded progression and engagement remain optional/post-V1. No new activation or scope approval.
+MS, PR, DI, CE and OP sub-gates refine existing SP slices only. Baseline moderation, signed desktop release integrity (for distributed desktop) and operational support are applicable release gates; expanded progression and engagement remain optional/post-V1. No new activation or scope approval.
+
+| Sub-gate | Owning slice(s) | Boundary |
+|---|---|---|
+| MS-01 / MS-02 / MS-03 | SP-06/11/12; SP-14/19; SP-22/23 respectively | roles, case workflow, integrated safety; private-beta baseline vs public candidate per doc 19 |
+| PR-01 / PR-02 / PR-03 | SP-19; conditional after SP-19/20; post-V1 respectively | verified stats first; optional milestones/titles and later progression |
+| DI-01 / DI-02 / DI-03 / DI-04 | SP-13; SP-15; SP-22; SP-23 respectively | shell, selected models, signed distribution, install experience if included |
+| CE-01 / CE-02 / CE-03 | SP-14/17/19; post-V1; post-V1 respectively | bounded template greetings/recaps first; polls and broader activities later |
+| OP-01 / OP-02 / OP-03 | SP-22; SP-23; SP-24 respectively | beta readiness, actual beta and public release evidence |
+
+SP-22 is an evidence gate for each named candidate, not a requirement to finish all public features before a smaller private beta. Record included/excluded slices and exact candidate SHA, and rerun affected and full applicable gates for the expanded public candidate before SP-24. Deferred features do not bypass security: prove disabled/unreachable and no unsafe shared dependencies. No slice runs automatically.

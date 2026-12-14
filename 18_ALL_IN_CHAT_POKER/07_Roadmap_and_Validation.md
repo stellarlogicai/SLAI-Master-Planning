@@ -2,15 +2,19 @@
 
 Document Status: Complete (planning capture; design remains subject to review)  
 Implementation Status: Planned / Parked  
-Last Updated: 2026-12-13  
-Implementation Repo: Historical reference `Mercetti/ALL-IN-CHAT-POKER`; revival location TBD  
-Related Commits: Historical recovery candidate `03b9acb802aff361a61386ddd86a378494ff095a`; reviewed HEAD `387516a042469729419cf9d05b97cd835b7d2476`  
+Last Updated: 2026-12-14  
+Implementation Repo: `stellarlogicai/Stellar-Poker` (parked revival); historical reference `Mercetti/ALL-IN-CHAT-POKER`  
+Related Commits: Preferred forensic recovery source `3da6541ea6fa9c0e142f32bef072acda7c96cae8` (January 9, 2026); protected archive `57b42508f4f431f002212a12fe96440be1b0a36c`; earlier December 28 candidate `03b9acb802aff361a61386ddd86a378494ff095a` and historical reviewed HEAD `387516a042469729419cf9d05b97cd835b7d2476` retained as evidence.  
 Validation: Source review only; executable recovery and external approvals pending  
 Remaining Follow-Ups: See [Roadmap and validation](07_Roadmap_and_Validation.md).
 
 ## Detailed implementation planning
 
 For execution planning use [Modernization contract](08_Modernization_Implementation_Contract.md), [Intelligence reuse](09_SLAI_Intelligence_Reuse_Contract.md) and [slice board](10_V1_Slice_Board_and_Acceptance.md). They refine this conceptual roadmap and capture the January 9 recovery checkpoint. No activation authorized.
+
+## Scope and execution authority
+
+[17 — V1 scope baseline](17_V1_Scope_Freeze.md) controls the proposed release boundary; [10 — V1 slice board](10_V1_Slice_Board_and_Acceptance.md) controls sequencing, dependency and acceptance gates; [23 — launch and support](23_Launch_and_Operational_Support.md) controls stage-specific operational evidence. Earlier conceptual phases and feature lists are historical direction, not competing commitments. Final founder acceptance and implementation activation remain separate and pending. ServicesOS remains priority one.
 
 ## Activation
 
@@ -26,11 +30,11 @@ Parked until Jamie explicitly promotes a bounded recovery effort, ServicesOS has
 | 5 Community integration | Discord private night and Twitch commands, companion, OBS, scoped host controls | Mixed clients and two rooms, no private-card leak, duplicate/late events handled |
 | 6 Stellar | recover Acey dialogue, public events, local runtime/model catalog, local memory, voice/moderation, animated 2D | Fallback, resource benchmark under OBS, approved character, privacy/security tests |
 | 7 Cosmetic and additional features | loadout, chip skins, card faces/backs, avatar rings, frames/nameplates, effects, outfits, profiles/stats, lobbies; other modes later | ownership/readability/cross-client/asset QA; purchases remain disabled until approved |
-| 8 Private beta and stabilization | friend/community sessions, outage tests, cost measurement, QA, packaging/signing | Release candidate with passing checks, founder approval, free-play only |
+| 8 Private beta and stabilization | approved smaller beta subset, friend/community sessions, outage tests, cost measurement and QA; packaging only if desktop included | SP-22 beta-subset readiness then SP-23 beta acceptance; SP-24 requires refreshed public-scope evidence, not automatic release |
 | 9 Commercial/event expansion | approved AIC store, creator branding/partnerships, optional encrypted personality backups (may move earlier if needed), charity free-entry tools | explicit scope, legal/provider/rights review, unit economics and tests |
 | Later only | 3D Stellar, Twitch Extension, tournaments, advanced creator studio, legally approved donation entry, real-money partner research | independent promotion and applicable approvals |
 
-Prior estimate (before 2D direction): 220–425 productive engineering hours, rough assumption of recoverable historical source and AI-assisted work; included 30–60 hours for 3D integration and excluded bespoke character modeling, approvals and unknown recovery. Not a delivery promise. Re-estimate after Phase 0 and reference scene; 2D may reduce complexity but desktop local runtime and memory add work. No schedule or spending commitment.
+Superseded historical estimate (before 2D direction; not a current forecast): 220–425 productive engineering hours, rough assumption of recoverable historical source and AI-assisted work; included 30–60 hours for 3D integration and excluded bespoke character modeling, approvals and unknown recovery. Not a delivery promise. Re-estimate after Phase 0 and reference scene; 2D may reduce complexity but desktop local runtime and memory add work. No schedule or spending commitment.
 
 ## Validation matrix
 

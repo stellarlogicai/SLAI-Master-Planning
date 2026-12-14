@@ -4,7 +4,7 @@ Document Status: Complete (planning capture; design remains subject to review)
 Implementation Status: Planned / Parked  
 Last Updated: 2026-12-14  
 Implementation Repo: `stellarlogicai/Stellar-Poker` (private, parked recovery archive); historical source `Mercetti/ALL-IN-CHAT-POKER`  
-Related Commits: Historical recovery candidate `03b9acb802aff361a61386ddd86a378494ff095a`; reviewed HEAD `387516a042469729419cf9d05b97cd835b7d2476`  
+Related Commits: Preferred forensic recovery source `3da6541ea6fa9c0e142f32bef072acda7c96cae8` (January 9, 2026); protected archive `57b42508f4f431f002212a12fe96440be1b0a36c`; earlier December 28 candidate `03b9acb802aff361a61386ddd86a378494ff095a` and historical reviewed HEAD `387516a042469729419cf9d05b97cd835b7d2476` retained as evidence.  
 Validation: Source review only; executable recovery and external approvals pending  
 Remaining Follow-Ups: See [Roadmap and validation](07_Roadmap_and_Validation.md).
 
@@ -25,6 +25,10 @@ The original game and Acey are the recovery scope. Helm is separate research; Ja
 Founder direction: modernize rather than reproduce the old visual quality; migrate to Netlify and Firebase; support browser play and downloadable streamer experience; keep chat participation and private hands; evolve Acey toward Stellar; prefer anime-style 2D character first; optional selected-model downloads, local streamer memory and cloud personality backup; customizable outfits/chip skins/frames/nameplates; AIC is cosmetic currency; defer real-money wagering; explore streamer-managed charity events and sponsored creator graphic sets.
 
 Planning recommendations, not final contracts: shared TypeScript engine, React web/desktop shell, Firestore-first authority, optional RTDB presence, local inference runtime, opt-in encrypted backup, separate virtual gameplay chips, free-entry fundraising initially, creator revenue share and model tiers. Exact framework, rules, licensing, prices, partnerships and launch conditions require validation and founder approval.
+
+## Scope and execution authority
+
+[17 — V1 scope baseline](17_V1_Scope_Freeze.md) controls the proposed release boundary; [10 — V1 slice board](10_V1_Slice_Board_and_Acceptance.md) controls sequencing, dependency and acceptance gates; [23 — launch and support](23_Launch_and_Operational_Support.md) controls stage-specific operational evidence. Earlier conceptual phases and feature lists are historical direction, not competing commitments. Final founder acceptance and implementation activation remain separate and pending. ServicesOS remains priority one.
 
 ## Document map
 
@@ -53,7 +57,7 @@ The visual contracts elaborate SP-09, SP-17, SP-20 and SP-22: approved reference
 - [Operating economics](16_Operating_Economics.md)
 - [V1 scope baseline and freeze gate](17_V1_Scope_Freeze.md)
 
-Founder direction December 14: published standard rules for traditional games; separate Sabotage and custom-game concept. Post-V1 experimental defaults, no paid abilities or arbitrary code. Planning closure draft: five remaining topics documented; scope acceptance, actual rules verification and activation remain pending.
+Founder direction December 14: published standard rules for traditional games; separate Sabotage and custom-game concept. Post-V1 experimental defaults, no paid abilities or arbitrary code. Planning closure: specifications 01–23 document the identified topics; final scope acceptance, actual rules verification and activation remain pending.
 
 - [Stellar voice listener and private audio](18_Stellar_Voice_and_Private_Audio.md) — game adapter for the [shared SLAI Voice Engine](../15_SLAI_Platform_Core/SLAI_Voice_Engine_and_Communication_Intelligence.md); optional V1 candidate subject to routing and hardware tests. No activation.
 
